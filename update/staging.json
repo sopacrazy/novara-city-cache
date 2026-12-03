@@ -2,11 +2,11 @@
     "schema":  1,
     "channel":  "staging",
     "packageName":  "com.laird.testx",
-    "latestCode":  1236,
-    "minimumCode":  1236,
+    "latestCode":  1238,
+    "minimumCode":  1238,
     "versionName":  "16.23.10-sem-update-fake",
-    "apkUrl":  "https://github.com/sopacrazy/novara-city-cache/releases/download/apk-staging-1236/NovaEra-staging-1236.apk",
-    "sha256":  "4a895bc65182235b0b155d28d749e48d4861076b68f6e2519666eb631742fbdb",
+    "apkUrl":  "https://github.com/sopacrazy/novara-city-cache/releases/download/apk-staging-1238/NovaEra-staging-1238.apk",
+    "sha256":  "092af6a1608ce72099af17921a41e502f1be447890946b963fadf78c68d3d992",
     "bytes":  84590140,
-    "publishedAt":  "2026-12-03T08:57:53Z"
+    "publishedAt":  "2026-12-03T11:30:26Z"
 }
