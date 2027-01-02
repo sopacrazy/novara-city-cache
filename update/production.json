@@ -2,11 +2,11 @@
     "schema":  1,
     "channel":  "production",
     "packageName":  "com.laird.prodx",
-    "latestCode":  1317,
-    "minimumCode":  1317,
+    "latestCode":  1318,
+    "minimumCode":  1318,
     "versionName":  "16.23.10-sem-update-fake",
-    "apkUrl":  "https://github.com/sopacrazy/novara-city-cache/releases/download/apk-production-1317/NovaEra-production-1317.apk",
-    "sha256":  "8ddd057c24d47e2d03378ed88aca784a432161d433e2f607a45782b2e2b8e6fb",
+    "apkUrl":  "https://github.com/sopacrazy/novara-city-cache/releases/download/apk-production-1318/NovaEra-production-1318.apk",
+    "sha256":  "56f77652e332652d2772240cf145f270f7ddf2d8449a88c1620e7cc11d100d69",
     "bytes":  148743022,
-    "publishedAt":  "2027-01-02T01:28:16Z"
+    "publishedAt":  "2027-01-02T14:20:19Z"
 }
